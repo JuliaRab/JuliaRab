@@ -6,7 +6,7 @@
 
 **Digital Editorial** — tecnologia com olhar de design.
 
-[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-juliarabello.vercel.app-8B3F4B?style=for-the-badge&labelColor=11100F)](https://juliarabello.vercel.app)
+[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-juliarabello.vercel.app-8B3F4B?style=for-the-badge&labelColor=11100F)](https://juliarabello.com.br)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-Julia%20Rabello-8B3F4B?style=for-the-badge&labelColor=11100F&logo=linkedin&logoColor=E8E1D8)](https://www.linkedin.com/in/juliarabello-)
 [![E-mail](https://img.shields.io/badge/E--MAIL-juliarabello.dev%40gmail.com-8B3F4B?style=for-the-badge&labelColor=11100F&logo=gmail&logoColor=E8E1D8)](mailto:juliarabello.dev@gmail.com)
 
