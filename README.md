@@ -59,7 +59,7 @@ Gosto de unir código e estética: interfaces limpas, editoriais, com identidade
 ### ✦ Em foco agora
 
 - 🌱 Aprofundando **Java**, **Python** e **JavaScript**
-- 🧠 Explorando agentes de IA e automações com **Claude Code**
+- 🧠 Explorando agentes de IA e automações
 - 🚀 Meu portfólio: [juliarabello.com.br](https://juliarabello.com.br)
 
 ### ✦ Vamos conversar?
