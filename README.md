@@ -2,12 +2,12 @@
 
 # Julia Rabello
 
-**Engenharia de Software · IA & Automação**
+**Desenvolvedora · IA & Automação · Low Code e Full Code**
 
 **Digital Editorial** — tecnologia com olhar de design.
 
-[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-juliarabello.vercel.app-8B3F4B?style=for-the-badge&labelColor=11100F)](https://juliarabello.com.br)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Julia%20Rabello-8B3F4B?style=for-the-badge&labelColor=11100F&logo=linkedin&logoColor=E8E1D8)](https://www.linkedin.com/in/juliarabello-)
+[![Portfólio](https://img.shields.io/badge/PORTF%C3%93LIO-juliarabello.com.br-8B3F4B?style=for-the-badge&labelColor=11100F)](https://juliarabello.com.br)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Julia%20Rabello-8B3F4B?style=for-the-badge&labelColor=11100F&logo=linkedin&logoColor=E8E1D8)](https://www.linkedin.com/in/ajuliarabello)
 [![E-mail](https://img.shields.io/badge/E--MAIL-juliarabello.dev%40gmail.com-8B3F4B?style=for-the-badge&labelColor=11100F&logo=gmail&logoColor=E8E1D8)](mailto:juliarabello.dev@gmail.com)
 
 </div>
@@ -16,18 +16,29 @@
 
 ### ✦ Sobre mim
 
-Estudante de **Engenharia de Software na FIAP**, baseada em São Paulo. Trabalho com **Operações de IA na une.cx**, onde cuido de sistemas internos (Base44, Lovable), agentes automatizados de WhatsApp, automações com Claude Code e auditoria de interações de IA conforme a ISO 42001.
+Desenvolvedora de São Paulo, com ingresso em **Engenharia de Software na FIAP em 2027**. Sou **Jovem Aprendiz de Desenvolvimento (Operações de IA) na une.cx**, onde desenvolvo sistemas internos e externos, automações, agentes de IA e chatbots para WhatsApp, e faço auditorias de conformidade conforme a ISO/IEC 42001 e a ISO/IEC 27001.
 
 Gosto de unir código e estética: interfaces limpas, editoriais, com identidade.
 
-🌐 Inglês avançado · Espanhol intermediário · Francês básico
+🌐 Inglês fluente · Espanhol intermediário avançado · Francês básico
+
+### ✦ Projetos
+
+| Projeto | O que é |
+|---|---|
+| [**Star Hop**](https://starhop.com.br) | Projeto real para cliente: site em três idiomas para uma consultoria de viagem aérea de animais (Next.js, Tailwind, Supabase) |
+| [**Simulador de Renda Fixa**](https://juliarabello.com.br/projetos/simulador-renda-fixa) | Rendimento descontando imposto de renda e inflação, com cada conta explicada |
+| [**Encurtador de Links**](https://github.com/JuliaRab/encurtador-links) | API com analytics de cliques (Python, FastAPI, SQLite, pytest) |
+| [**Leitor de Libras**](https://github.com/JuliaRab/leitor-libras) | Reconhece o alfabeto de Libras pela webcam ([testar](https://leitor-libras.vercel.app)) |
+| [**Miúda Doceria**](https://miuda.juliarabello.com.br) | Projeto conceitual de marca e site |
 
 ### ✦ O que eu faço
 
 | | |
 |---|---|
-| 🤖 **IA & Automação** | Agentes de WhatsApp, ajuste de prompts, testes de fluxo |
-| 🖥️ **Web** | Sites e landing pages com React, Vite e Tailwind |
+| 🤖 **IA & Automação** | Agentes de IA, chatbots para WhatsApp, automação de processos, engenharia de prompts |
+| 🖥️ **Desenvolvimento** | Sites e sistemas com React, Next.js e Tailwind, além de Base44 e Lovable |
+| 🛡️ **Auditoria** | Conformidade com ISO/IEC 42001 e ISO/IEC 27001 |
 | 🎨 **Design** | Identidade visual e interfaces (Photoshop, Illustrator, Premiere, After Effects) |
 
 ### ✦ Stack
@@ -40,15 +51,18 @@ Gosto de unir código e estética: interfaces limpas, editoriais, com identidade
 ![Vite](https://img.shields.io/badge/Vite-8B3F4B?style=flat-square&logo=vite&logoColor=E8E1D8&labelColor=11100F)
 ![Tailwind](https://img.shields.io/badge/Tailwind-8B3F4B?style=flat-square&logo=tailwindcss&logoColor=E8E1D8&labelColor=11100F)
 ![Git](https://img.shields.io/badge/Git-8B3F4B?style=flat-square&logo=git&logoColor=E8E1D8&labelColor=11100F)
+![Next.js](https://img.shields.io/badge/Next.js-8B3F4B?style=flat-square&logo=nextdotjs&logoColor=E8E1D8&labelColor=11100F)
+![Supabase](https://img.shields.io/badge/Supabase-8B3F4B?style=flat-square&logo=supabase&logoColor=E8E1D8&labelColor=11100F)
+![Netlify](https://img.shields.io/badge/Netlify-8B3F4B?style=flat-square&logo=netlify&logoColor=E8E1D8&labelColor=11100F)
 ![Vercel](https://img.shields.io/badge/Vercel-8B3F4B?style=flat-square&logo=vercel&logoColor=E8E1D8&labelColor=11100F)
 
 ### ✦ Em foco agora
 
-- 🌱 Aprofundando **Python**, **JavaScript** e **React**
+- 🌱 Aprofundando **Java**, **Python** e **JavaScript**
 - 🧠 Explorando agentes de IA e automações com **Claude Code**
-- 🚀 Construindo meu portfólio: [juliarabello.com.br](https://juliarabello.com.br)
+- 🚀 Meu portfólio: [juliarabello.com.br](https://juliarabello.com.br)
 
 ### ✦ Vamos conversar?
 
-Aberta a conversas sobre tecnologia, IA aplicada e oportunidades de estágio. O jeito mais rápido é pelo [portfólio](https://juliarabello.vercel.app) ou pelo [LinkedIn](https://www.linkedin.com/in/juliarabello-).
+Aberta a conversas sobre tecnologia, IA aplicada e oportunidades de estágio. O jeito mais rápido é pelo [portfólio](https://juliarabello.com.br) ou pelo [LinkedIn](https://www.linkedin.com/in/ajuliarabello).
 
